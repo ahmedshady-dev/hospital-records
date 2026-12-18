@@ -1,0 +1,19 @@
+# Build output
+*.o
+*.obj
+hospital
+hospital.exe
+
+# Data the program writes while it runs (patients.csv, doctors.csv,
+# appointments.csv). The program recreates the folder on first save.
+data/
+
+# Editor and OS clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
